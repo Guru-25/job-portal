@@ -14,8 +14,8 @@ config({ path: "./config/config.env" });
 
 app.use(
   cors({
-    origin: [process.env.FRONTEND_URL],
-    method: ["GET", "POST", "DELETE", "PUT"],
+    origin: [process.env.FRONTEND_URL, 'https://your-vercel-app.vercel.app'],
+    methods: ["GET", "POST", "DELETE", "PUT"],
     credentials: true,
   })
 );
